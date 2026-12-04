@@ -218,7 +218,7 @@ The `$pdf$` hashes were also extracted with **Networkwalks Hash Calculator** and
 
 **Figure 08 — PDF hash extraction using Networkwalks Hash Calculator**
 
-![PDF password hash extraction](evidence/04-document-security/pdf-hash-extraction.png)
+![PDF password hash extraction](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/hash%20calculator.png)
 
 **John the Ripper verification — Report 3**
 
@@ -240,27 +240,11 @@ The PDF permissions field required conversion from its unsigned representation b
 | `patient_report_2.pdf` | Standard V2.3 (128-bit) | Successful |
 | `patient_report_3.pdf` | Standard V2.3 (128-bit) | Successful |
 
-**Figure 09 — Report 1 password recovery**
 
-![Report 1 dictionary password recovery](evidence/04-document-security/password-test-report-one.png)
-
-**Figure 10 — Report 2 password recovery**
-
-![Report 2 dictionary password recovery](evidence/04-document-security/password-test-report-two.png)
-
-**Figure 11 — Report 3 password recovery**
-
-![Report 3 dictionary password recovery](evidence/04-document-security/password-test-report-three.png)
 
 **Opened report evidence — three PDFs**
+![Report 3 dictionary password recovery](evidence/04-document-security/password-test-report-three.png)
 
-<p align="center">
-  <a href="evidence/04-document-security/decrypted-report-one.png"><img src="evidence/04-document-security/decrypted-report-one.png" alt="Opened pathology report 1" width="32%"></a>
-  <a href="evidence/04-document-security/decrypted-report-two.png"><img src="evidence/04-document-security/decrypted-report-two.png" alt="Opened pathology report 2" width="32%"></a>
-  <a href="evidence/04-document-security/decrypted-report-three.png"><img src="evidence/04-document-security/decrypted-report-three.png" alt="Opened pathology report 3" width="32%"></a>
-</p>
-
-<p align="center"><sub>Figure 12 — Report 1</sub> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <sub>Figure 13 — Report 2</sub> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <sub>Figure 14 — Report 3</sub></p>
 
 **Impact:** All three report passwords were recovered through dictionary testing, reducing the confidentiality provided by password-based encryption after the documents were obtained.
 
