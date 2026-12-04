@@ -186,7 +186,7 @@ admin' --
 
 **Figure 06 — SQL syntax error disclosed by the patient login**
 
-![Patient login displaying a MySQL syntax error](evidence/03-initial-access/login-input-and-sql-error.png)
+![Patient login displaying a MySQL syntax error](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/Screenshot%202.png)
 
 **Figure 07 — Patient portal access and available pathology reports**
 
