@@ -168,7 +168,7 @@ Different authentication error messages disclosed whether a username existed.
 
 **Figure 05 — Username enumeration and authentication responses**
 
-![Different login responses with authentication-error evidence](evidence/03-initial-access/username-enumeration-and-sql-error.png)
+![Different login responses with authentication-error evidence](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/Screenshot%202.png)
 
 #### F-01 — SQL Injection Authentication Bypass
 
