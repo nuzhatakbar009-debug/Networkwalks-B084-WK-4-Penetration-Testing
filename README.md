@@ -293,6 +293,19 @@ The PDF permissions field required conversion from its unsigned representation b
 
 ---
 
-## 05. Conclusion
+### 05. Conclusion
 
 The assessment demonstrated how weaknesses in authentication, file exposure and PDF password protection can compound the impact of a web application compromise. The highest-priority issues were patient-portal authentication bypass and the publicly accessible SQL backup. The recommended fixes focus on secure query handling, proper file and report access controls, strong document protection, and metadata sanitization.
+# 👤 Author
+
+**Nuzhat Shaheen**\
+Cybersecurity  intern Batch( B084)
+
+LinkedIn: [https://www.linkedin.com/in/nuzhat-akbar-a17963289)
+
+---
+
+## 📌 Project Information
+
+**Program Name:** Cybersecurity  Internship Program at Networkwalks |**Week:** 04| **Project:**
+penetration testing report
