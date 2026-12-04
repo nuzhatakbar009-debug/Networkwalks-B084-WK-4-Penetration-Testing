@@ -313,6 +313,6 @@ LinkedIn: [https://www.linkedin.com/in/nuzhat-akbar-a17963289)
 
 ## 📌 Project Information
 
-**Program Name:** Cybersecurity  Internship Program at Networkwalks |**Week:** 03 | **Project:**
-Password Hacking With JTR & Networkwalks Tools 
+**Program Name:** Cybersecurity  Internship Program at Networkwalks |**Week:** 04 | **Project:** penetration testing
+ 
 
