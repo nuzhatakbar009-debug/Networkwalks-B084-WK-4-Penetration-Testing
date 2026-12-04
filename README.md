@@ -190,7 +190,7 @@ admin' --
 
 **Figure 07 — Patient portal access and available pathology reports**
 
-![Patient portal showing three downloadable pathology reports](evidence/03-initial-access/patient-portal-access.png)
+![Patient portal showing three downloadable pathology reports](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/Screenshot%203.png)
 
 **Impact:** The authentication weakness permitted access to protected portal functionality and retrieval of the encrypted pathology reports. Access to those reports is documented as the impact of F-01, not counted as a separate independently verified authorization flaw.
 
