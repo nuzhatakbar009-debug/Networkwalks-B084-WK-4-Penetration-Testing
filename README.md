@@ -273,7 +273,6 @@ The PDF permissions field required conversion from its unsigned representation b
 
 
 ```
-
 ## 04. Findings & Remediation
 
 | Finding | Recommended action |
