@@ -269,7 +269,7 @@ The PDF permissions field required conversion from its unsigned representation b
 **Objective:** Examine metadata from all three decrypted PDFs and correlate internal identifiers with database records.
 
 
-![](https://github.com/nuzhatakbar009-debug/NETWORKWALKS-B084-WK-3-PM1-2-Password-Cracking/blob/main/Screenshot%206.png)
+![](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/meta-data.png)
 
 
 **Observed metadata**
