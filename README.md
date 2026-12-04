@@ -243,9 +243,15 @@ The PDF permissions field required conversion from its unsigned representation b
 
 
 **Opened report evidence — three PDFs**
-![Report 3 dictionary password recovery](evidence/04-document-security/password-test-report-three.png)
+![Report 3 dictionary password recovery](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/report1.png)
 
+------------------
+![Report 3 dictionary password recovery](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/report2.png  )
 
+---------------------
+![Report 3 dictionary password recovery](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/report%203.png)
+
+---------------
 **Impact:** All three report passwords were recovered through dictionary testing, reducing the confidentiality provided by password-based encryption after the documents were obtained.
 
 ### Phase 5 — PDF Metadata Analysis
