@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔐W4 Cybersecurity and Ethical Hacking - Black-Box Penetration-Testing
+# 🔐W4 Cybersecurity and Ethical Hacking - Black-Box Penetration-Testing Report
 
 
 </div>
@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/NetworkWalks-404040?style=flat-square&labelColor=C00000" />
 
 </p>
-
+Mediroza General Hospital
 | Assessment | Details |
 |:--|:--|
 | **Assessment Type** | External Black-Box Web Application Penetration Test |
