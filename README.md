@@ -274,28 +274,22 @@ The PDF permissions field required conversion from its unsigned representation b
 
 ```
 
-**Result:** The `j.malik` identifier matched **Jameel Malik**, **IT Systems Administrator**, in the exposed staff table. The PDF comment corroborated the `/old/` backup location found during reconnaissance and enumeration.
 
-**Figure 15 — PDF metadata and matching staff database record**
-
-![PDF metadata and matching IT staff record](evidence/05-metadata/metadata-and-backup-correlation.png)
-
-**Impact:** Document metadata disclosed an internal identifier, software details and a backup-directory reference, strengthening the connection between the separate findings.
-
----
 
 ## 04. Findings & Remediation
 
+
 | Finding | Recommended action |
-|:--|:--|
-| **F-01 — SQL Injection** | Replace string-built queries with parameterized statements, verify passwords separately and consistently, suppress database error details and regression-test authentication. |
-| **F-02 — Exposed Database Backup** | Remove SQL dumps from publicly served directories; restrict backup storage and review exposed deployment artifacts. |
-| **F-03 — Weak PDF Passwords** | Enforce strong, unique document passwords and authenticated, user-specific access to downloads. |
-| **F-04 — PDF Metadata** | Strip internal author identifiers, comments and unnecessary software metadata before distributing reports. |
-| **F-05 — Username Enumeration** | Use the same error response for failed logins; apply rate limiting and monitoring. |
-| **F-06 — Directory Listing** | Disable directory indexing and restrict legacy paths. |
+|---|---|
+|**F-01 — SQL Injection** | Replace string-built queries with parameterized statements, verify passwords separately and consistently, suppress database error details and regression-test authentication. |
+|**F-02 — Exposed Database Backup** | Remove SQL dumps from publicly served directories; restrict backup storage and review exposed deployment artifacts. |
+|**F-03 — Weak PDF Passwords** | Enforce strong, unique document passwords and authenticated, user-specific access to downloads. |
+|**F-04 — PDF Metadata** | Strip internal author identifiers, comments and unnecessary software metadata before distributing reports. |
+|**F-05 — Username Enumeration** | Use the same error response for failed logins; apply rate limiting and monitoring. |
+|**F-06 — Directory Listing** | Disable directory indexing and restrict legacy paths. |
 
 **Remediation priority:** Fix authentication and remove the public backup first, followed by report security and information-disclosure weaknesses.
+
 
 ---
 
