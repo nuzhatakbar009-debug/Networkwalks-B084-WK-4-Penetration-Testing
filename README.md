@@ -133,7 +133,7 @@ The backup contained a `staff` table (**30 records**) and a `shareholders` table
 
 **Figure 03 — Staff table structure and populated records**
 
-![SQL backup: staff table structure and records](evidence/02-enumeration/database-staff-evidence.png)
+![SQL backup: staff table structure and records](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/staff.png)
 
 **Figure 04 — Shareholder table structure and populated records**
 
