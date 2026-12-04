@@ -137,7 +137,7 @@ The backup contained a `staff` table (**30 records**) and a `shareholders` table
 
 **Figure 04 — Shareholder table structure and populated records**
 
-![SQL backup: shareholder table structure and records](evidence/02-enumeration/database-shareholder-evidence.png)
+![SQL backup: shareholder table structure and records](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/share%20holders.png)
 
 **Impact:** Public access to the database backup disclosed sensitive organizational and financial records. Directory listing made the legacy file easier to discover.
 
