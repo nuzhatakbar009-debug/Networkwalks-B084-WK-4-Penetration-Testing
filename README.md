@@ -120,7 +120,7 @@ wget https://medirozahospital.com/old/mediroza_db_backup_2019.sql
 
 **Figure 02 — Exposed directory listing and database backup retrieval**
 
-![Legacy directory listing and SQL backup retrieval](evidence/02-enumeration/backup-directory-and-download.png)
+![Legacy directory listing and SQL backup retrieval](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/Screenshot%20%2055.png)
 
 **Database inspection**
 
