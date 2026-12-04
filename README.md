@@ -95,7 +95,7 @@ curl -s https://medirozahospital.com/robots.txt
 
 **Figure 01 — WHOIS, web fingerprinting and `robots.txt` discovery**
 
-![Reconnaissance: WHOIS information, WhatWeb and robots.txt](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/Screenshot%20%2055.png)
+![Reconnaissance: WHOIS information, WhatWeb and robots.txt](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/Screenshot%204.png)
 
 ### Phase 2 — Scanning & Enumeration
 
