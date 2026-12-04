@@ -302,15 +302,17 @@ strong document protection, and metadata sanitization.
 
 
 
-
-#👤 Author
+# 👤 Author
 
 **Nuzhat Shaheen**\
-Cybersecurity intern (Batch: B084)
+Cybersecurity  intern Batch( B084)
 
 LinkedIn: [https://www.linkedin.com/in/nuzhat-akbar-a17963289)
 
 ---
 
 ## 📌 Project Information
-Program Name: Cybersecurity internship  at Networkwalks|Week:04|Project | penetration testing
+
+**Program Name:** Cybersecurity  Internship Program at Networkwalks |**Week:** 03 | **Project:**
+Password Hacking With JTR & Networkwalks Tools 
+
