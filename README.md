@@ -268,18 +268,9 @@ The PDF permissions field required conversion from its unsigned representation b
 
 **Objective:** Examine metadata from all three decrypted PDFs and correlate internal identifiers with database records.
 
-#### F-04 — Sensitive PDF Metadata Disclosure
 
-**Metadata extraction (Kali zsh)**
+(https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/Screenshot%202.png)
 
-```zsh
-for n in 1 2 3; do
-  read -rs "pdfpass?PDF $n password: "; echo
-  echo "patient_report_$n.pdf"
-  qpdf --password="$pdfpass" --decrypt ~/Downloads/patient_report_${n}.pdf - | exiftool -Author -Creator -Producer -Comments -
-  unset pdfpass
-done
-```
 
 **Observed metadata**
 
@@ -290,10 +281,7 @@ done
 | All three reports | Creator: `Mediroza CMS 1.4.2`; Producer: `Mediroza Lab Reporting Module` |
 | Report 3 comment | `DB backup moved to /old before site migration, do not delete` |
 
-**Database correlation**
 
-```bash
-grep -Fi 'j.malik' ~/mediroza_db_backup_2019.sql | awk -F"'" '{print "Name:", $2, "| Role:", $4, "| Department:", $6}'
 ```
 
 **Result:** The `j.malik` identifier matched **Jameel Malik**, **IT Systems Administrator**, in the exposed staff table. The PDF comment corroborated the `/old/` backup location found during reconnaissance and enumeration.
