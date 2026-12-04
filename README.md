@@ -23,12 +23,15 @@
   <img src="https://img.shields.io/badge/NetworkWalks-404040?style=flat-square&labelColor=C00000" />
 
 </p>
-Mediroza General Hospital
+# Black-Box Penetration Testing Report
+
+## Mediroza General Hospital
+
 | Assessment | Details |
 |:--|:--|
 | **Assessment Type** | External Black-Box Web Application Penetration Test |
 | **Target** | `https://medirozahospital.com` |
-| **Penetration Tester** | **Uwes Kulabkar** |
+| **Penetration Tester** | **Nuzhat Shaheen** |
 | **Program** | Networkwalks Cybersecurity Internship — Batch B084, Week 4 |
 | **Testing Environment** | Kali Linux, Firefox |
 | **Overall Risk** | **Critical** |
@@ -321,6 +324,3 @@ grep -Fi 'j.malik' ~/mediroza_db_backup_2019.sql | awk -F"'" '{print "Name:", $2
 ## 05. Conclusion
 
 The assessment demonstrated how weaknesses in authentication, file exposure and PDF password protection can compound the impact of a web application compromise. The highest-priority issues were patient-portal authentication bypass and the publicly accessible SQL backup. The recommended fixes focus on secure query handling, proper file and report access controls, strong document protection, and metadata sanitization.
-
-**Uwes Kulabkar**  
-*Networkwalks Cybersecurity Internship — Batch B084*
