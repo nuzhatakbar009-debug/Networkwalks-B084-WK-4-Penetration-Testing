@@ -246,7 +246,7 @@ The PDF permissions field required conversion from its unsigned representation b
 ![Report 3 dictionary password recovery](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/report1.png)
 
 ------------------
-![Report 3 dictionary password recovery](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/report2.png  )
+![Report 3 dictionary password recovery](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/report2.png)
 
 ---------------------
 ![Report 3 dictionary password recovery](https://github.com/nuzhatakbar009-debug/Networkwalks-B084-WK-4-Penetration-Testing/blob/main/report%203.png)
