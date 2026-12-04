@@ -274,11 +274,10 @@ The PDF permissions field required conversion from its unsigned representation b
 
 ```
 
-
 ## 04. Findings & Remediation
 
 | Finding | Recommended action |
-|---|---|
+|:--|:--|
 | **F-01 — SQL Injection** | Replace string-built queries with parameterized statements, verify passwords separately and consistently, suppress database error details and regression-test authentication. |
 | **F-02 — Exposed Database Backup** | Remove SQL dumps from publicly served directories; restrict backup storage and review exposed deployment artifacts. |
 | **F-03 — Weak PDF Passwords** | Enforce strong, unique document passwords and authenticated, user-specific access to downloads. |
@@ -287,6 +286,13 @@ The PDF permissions field required conversion from its unsigned representation b
 | **F-06 — Directory Listing** | Disable directory indexing and restrict legacy paths. |
 
 **Remediation priority:** Fix authentication and remove the public backup first, followed by report security and information-disclosure weaknesses.
+
+---
+
+## 05. Conclusion
+
+The assessment demonstrated how weaknesses in authentication, file exposure and PDF password protection can compound the impact of a web application compromise. The highest-priority issues were patient-portal authentication bypass and the publicly accessible SQL backup. The recommended fixes focus on secure query handling, proper file and report access controls, strong document protection, and metadata sanitization.
+
 
 ---
 
